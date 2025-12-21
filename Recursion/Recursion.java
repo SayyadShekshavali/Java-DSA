@@ -3,9 +3,7 @@ public class Recursion {
         if (low > high) {
             return -1; 
         }
-
         int mid = low + (high - low) / 2;
-
         if (arr[mid] == key) {
             return mid;
         } else if (key < arr[mid]) {
@@ -18,12 +16,9 @@ public class Recursion {
          if (n == 1 || n == 0) {
             return true;
         }
-
         if (arr[n - 1] < arr[n - 2]) {
             return false;
         }
-
-     
         return isSorted(arr, n - 1);
         
     }

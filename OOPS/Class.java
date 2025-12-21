@@ -29,4 +29,4 @@ public class Class {
 //! Acess Modifiers: 
 //? public: The code is accessible for all classes
 //? private: The code is only accessible within the declared class
-//? protected:The code is accessible in the same package and subclasses. You will learn more about subclasses and superclasses.
+//? protected:The code is accessible in the same package and subclasses

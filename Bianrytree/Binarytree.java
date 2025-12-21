@@ -23,7 +23,6 @@ static  class Binarytree1{
       idx++;
      if(Nodes[idx]==-1||idx>=Nodes.length){
         return null;
-
      }
      Node newNode=new Node(Nodes[idx]);
      newNode.left=buildTree(Nodes);
@@ -31,7 +30,6 @@ static  class Binarytree1{
      
 return newNode;
        } 
-
     }
  //! Pre-Order  
 public static void preOrder(Node root){
@@ -81,7 +79,7 @@ Queue<Node>  q=new LinkedList<>();
       break;
       }
       else{
-         q.add(null);
+         q.add(null);  
       }
    }
    else{

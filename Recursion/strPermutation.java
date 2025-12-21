@@ -9,7 +9,6 @@ public class strPermutation {
          char currChar=str.charAt(i);
          String combo=str.substring(0, i)+str.substring(i+1);
          generatePermutation(combo, result+currChar);
-            
         }
     }
     public static void main(String[] args) {

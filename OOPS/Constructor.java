@@ -16,7 +16,7 @@ public static void main(String[] args) {
 }
 
 //! Why should we use Constructor ?
-//?Initialize object	Set default or user-defined values
+//?Initialize object Set default or user-defined values
 //? Automatic call	Less code, fewer mistakes
 // class Car {
 //     Car() {
