@@ -1,0 +1,19 @@
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.util.Arrays;
+public class Fibonacci{
+    public static int nthFibo(int n,int[] dp){
+        if(n<=1)return n;
+        if(dp[n]!=-1)return dp[n];
+        dp[n]=nthFibo(n-1, dp)+nthFibo(n-2, dp);
+        return dp[n];
+    }
+    public static void main(String[] args)throws IOException{
+        BufferedReader br=new BufferedReader(new InputStreamReader(System.in));
+        int n=Integer.parseInt(br.readLine());
+        int[] dp=new int[n+1];
+          Arrays.fill(dp, -1);
+         System.out.print(nthFibo(n, dp));
+    }
+}
