@@ -1,3 +1,12 @@
+//! We divide the array into smaller parts until each part has only one element.
+//! Then we start merging those parts in sorted order using comparison.
+//! While merging, we store elements in a temporary array,
+//! and finally copy them back to the original array in correct positions.
+
+//& divide → split array into two halves
+//& divide(left)
+//& divide(right)
+//& merge → combine sorted halves
 public class Mergesort {
 
     public void conquer(int[] nums, int si, int ei, int mid) {
@@ -13,7 +22,6 @@ public class Mergesort {
                 merged[x++] = nums[idx2++];
             }
         }
-
         while (idx1 <= mid) {
             merged[x++] = nums[idx1++];
         }
@@ -22,7 +30,7 @@ public class Mergesort {
             merged[x++] = nums[idx2++];
         }
 
-        for (int i = 0, j = si; i < merged.length; i++, j++) {
+        for (int i = 0, j = si; i < merged.length; i++, j++){
             nums[j] = merged[i];
         }
     }

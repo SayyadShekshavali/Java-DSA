@@ -9,8 +9,8 @@ public class BubbleSort {
         for(int j=0;j<n-i-1;j++){
             if(nums[j]>nums[j+1]){
                 swap(nums,j,j+1);
-            }
-        }    
+             }
+          }    
         }
     }
         void printSorted(int[] nums,int n){

@@ -10,7 +10,6 @@ public class NumsPermutations {
             result.add(new ArrayList<>(curr)); 
             return;
         }
-
         curr.add(nums[i]);
         build(nums, i + 1, curr, result);
         curr.remove(curr.size() - 1);
