@@ -1,7 +1,5 @@
 
 import java.util.HashMap;
-
-
 class SubarrayswithKDifferentIntegers {
 public static void main(String[] args){
     int[] arr={1,2,1,2,3};

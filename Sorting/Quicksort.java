@@ -4,7 +4,6 @@
 //& quickSort(left)
 //& quickSort(right)
 
-
 public class Quicksort {
        //* Here partitioning occurs  */
     public static void sorting(int[] arr, int si, int ei) {
